@@ -7,3 +7,9 @@ Este es mi primer proyecto usando Git.
 
 ## Última actualizacion
 editado desde GitHub web interface
+
+## Información del proyecto
+Versión desarrollada en rama feature
+
+## Información del proyecto
+Versión desarrollada en rama main
