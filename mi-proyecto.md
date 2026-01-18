@@ -4,3 +4,6 @@ Este es mi primer proyecto usando Git.
 
 ## Características
 - Aprendiendo Git paso a paso.
+
+## Última actualizacion
+editado desde GitHub web interface
